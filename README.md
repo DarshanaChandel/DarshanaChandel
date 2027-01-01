@@ -1,132 +1,135 @@
-\<h1 align="center">Hi, I'm Darshana Chandel 👋\</h1>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:090E1A,45:172554,100:312E81&text=DARSHANA%20CHANDEL&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=Building%20with%20curiosity.%20Engineering%20with%20purpose.&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Darshana Chandel — GitHub profile banner" />
+<a href="https://github.com/DarshanaChandel">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=8BBAFF&center=true&vCenter=true&width=720&lines=Software+Developer+in+the+making;MERN+Stack+%7C+C%2B%2B+%7C+Open+Source;Turning+real-world+problems+into+working+software" alt="Typing introduction" />
+</a>
 
-\<h3 align="center">Software Engineering Student | Full-Stack Developer | Competitive Programmer | Open-Source Contributor\</h3>
 
-\<p align="center">   Building practical software, exploring system architecture, solving problems, and contributing to open source. \</p>
+<a href="https://github.com/DarshanaChandel?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-172554?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+ 
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-\<p align="center">   \<a href="[https://github.com/DarshanaChandel](https://github.com/DarshanaChandel)">     \<img src="[https://komarev.com/ghpvc/?username=DarshanaChandel&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=DarshanaChandel\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/>   \</a>   \<a href="[https://www.linkedin.com/in/darshanac1647/](https://www.linkedin.com/in/darshanac1647/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://leetcode.com/u/Darshana_Chandel/](https://leetcode.com/u/Darshana_Chandel/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=flat&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=flat\&logo=leetcode)" alt="LeetCode"/>   \</a> \</p>
 
----
 
-## About Me
+<img src="https://komarev.com/ghpvc/?username=DarshanaChandel&style=flat-square&color=64748b&label=PROFILE+VIEWS" alt="Profile views" /></div>01 / THE DEVELOPER
+I'm Darshana Chandel, a second-year B.Tech student in Artificial Intelligence & Data Science at K. J. Somaiya Institute of Technology, Mumbai.
 
-I'm a second-year B.Tech student in Artificial Intelligence and Data Science at KJSIT, Mumbai, with a strong interest in software engineering and building technology that solves real-world problems.
+I enjoy taking ideas from a rough problem statement to a working product: understanding the problem, shaping the experience, building the application, and improving it through feedback.
 
-My primary focus is full-stack development, data structures and algorithms, software architecture, and open-source development.
+My current focus is full-stack software development, problem-solving with C++, and meaningful open-source contribution. I’m especially interested in projects where thoughtful engineering can make a practical difference.
+CURRENTLY BUILDING     Full-stack applications & developer skills
+LEARNING               MERN • C++ / DSA • Backend engineering
+EXPLORING              Open source • Cloud • AI-powered applications
+APPROACH               Learn deeply → Build thoughtfully → Improve continuously
+02 / SELECTED WORK
+A few projects that represent the kind of problems I like working on.
+<table>
+<tr>
+<td width="50%" valign="top">01 · ScanBite
+Food Safety Intelligence Ecosystem
 
-- 💻 Developing with the MERN stack and modern JavaScript technologies.
-- 🧠 Practising Data Structures and Algorithms using C++.
-- 🌐 Exploring open-source development and contributing to Oppia.
-- 🏗️ Interested in system design, backend architecture, and scalable applications.
-- ⚡ Exploring Agentic AI and applications built around LLMs.
-- ☁️ Learning cloud technologies and exploring AWS.
+A concept focused on making packaged-food information easier to verify and act on, connecting consumers, manufacturers, and food-safety stakeholders.
 
-I believe in understanding systems from the inside out, not just making applications work.
+Product verification Food safety Civic tech
+</td>
+<td width="50%" valign="top">02 · Golden Hour Ambulance
+Emergency Healthcare Coordination
 
-## Tech Stack
+A project concept focused on improving coordination between ambulances, hospitals, and patients’ families during time-critical emergencies.
 
-**Languages**
+Healthcare tech Coordination Emergency response
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,js,ts,python,sql](https://skillicons.dev/icons?i=cpp,js,ts,python,sql)" />
-\</p>
+<a href="https://github.com/DarshanaChandel/GOLDEN-HOUR">↗ View repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">03 · Child Malnutrition Impact Estimator
+Climate, Food Systems & Child Nutrition
 
-**Frontend Development**
+Explores how climate patterns and pulse-price changes can affect nutrition, alongside a regional impact explorer and child assessment flow.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap)" /> \</p>
+React Vite Tailwind CSS
 
-**Backend Development & Databases**
+<a href="https://github.com/DarshanaChandel/Child-Malnutrition-Impact-Estimator">↗ View repository</a>
+ · 
+<a href="https://child-malnutrition-impact-estimator.vercel.app/">↗ Live project</a>
+</td>
+<td width="50%" valign="top">04 · SkillPath AI
+Personalized Career Guidance
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,supabase](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,supabase)" />
-\</p>
+A student-focused application designed to turn a learner’s profile and interests into a more structured skill-development direction.
 
-**Tools, Platforms & Technologies**
+React JavaScript Frontend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vite,linux,aws](https://skillicons.dev/icons?i=git,github,vscode,vite,linux,aws)" />
-\</p>
+<a href="https://github.com/DarshanaChandel/skillpath-ai">↗ View repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">05 · FairDrop
+Fair & Transparent Resource Allocation
 
-**Currently Exploring:** Angular, TypeScript, Agentic AI, LLM-based applications, system architecture and cloud technologies.
+A hackathon project exploring fair allocation when demand greatly exceeds supply, with a focus on transparent distribution.
 
-## Featured Projects
+JavaScript Web development Hackathon project
 
-### 1. Child Malnutrition Impact Estimator
+<a href="https://github.com/DarshanaChandel/Fair-Drop">↗ View repository</a>
+</td>
+<td width="50%" valign="top">06 · More in the workshop
+Experiments, practice & ideas
 
-An interactive climate and nutrition analytics application exploring how El Niño and climate variability can influence Indian monsoons, pulse prices, and child nutrition.
+I also use smaller builds and experiments to strengthen fundamentals, test ideas, and learn how real software systems fit together.
 
-- Regional impact exploration and child assessment.
-- Interactive data-driven insights.
-- Connects climate-related changes with potential nutritional outcomes.
+<a href="https://github.com/DarshanaChandel?tab=repositories">↗ Browse all repositories</a>
+</td>
+</tr>
+</table>03 / MY ENGINEERING TOOLKIT
+<div align="center">LANGUAGES
+<img src="https://skillicons.dev/icons?i=cpp,js,python,html,css&theme=dark" alt="C++, JavaScript, Python, HTML and CSS" />
 
-**Tech:** React, TypeScript, Vite, Tailwind CSS.
 
-[Repository](https://github.com/DarshanaChandel/Child-Malnutrition-Impact-Estimator)
+FRONTEND & UI
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" alt="React, Tailwind CSS, Bootstrap and Vite" />
 
-### 2. SkillPath AI
 
-A student-focused platform designed to identify skill gaps, explore career options, and generate personalized learning paths based on individual goals and interests.
+BACKEND & DATABASES
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,supabase&theme=dark" alt="Node.js, Express, MySQL, PostgreSQL and Supabase" />
 
-**Tech:** React, JavaScript, Tailwind CSS.
 
-[Repository](https://github.com/DarshanaChandel/skillpath-ai)
+DEVELOPER TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws&theme=dark" alt="Git, GitHub, VS Code, Vercel and AWS" /></div>
+Some technologies are part of my current learning journey; I’m continuously strengthening depth through hands-on projects.
+04 / OPEN SOURCE & COMMUNITY
+I’m working towards becoming a stronger open-source contributor by learning established codebases, understanding their contribution workflows, and making changes that are useful to maintainers and users.
 
-### 3. Fair-Drop
+Currently exploring
+- Oppia — understanding the codebase and investigating learner-facing improvements.
+- Webpack — studying its internals and exploring potential contribution areas.
+I value clear issue discussions, small reviewable changes, tests, documentation, and respectful collaboration.
 
-A high-demand ticket allocation and bot-protection project focused on fair resource distribution when demand significantly exceeds availability.
+<a href="https://github.com/oppia/oppia/issues/20330">↗ Oppia issue I'm exploring</a>
+ · 
+<a href="https://github.com/webpack/webpack">↗ Webpack repository</a>
+05 / MILESTONES
+- IET India Scholarship 2026 — selected among the Top 3,000 applicants out of 48,761; advanced to Stage 2.
+- Smart India Hackathon internal selection — Rank 3 among 83 teams with Team VITALITY.
+- Avishkar 2026–27 — ScanBite selected among the zonal-round projects.
+- National Essay Writing Competition — secured 99th rank and received an invitation to the Kartavya Path Republic Day celebration.
+- Leadership & community — involved in technical teams, student initiatives, and communication-focused activities.
+06 / GITHUB, IN MOTION
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=DarshanaChandel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8BBAFF&icon_color=8BBAFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanaChandel&layout=compact&hide_border=true&bg_color=0D1117&title_color=8BBAFF&text_color=C9D1D9&langs_count=6" alt="Most used languages" />
 
-**Tech:** TypeScript and modern web technologies.
 
-[Repository](https://github.com/DarshanaChandel/Fair-Drop)
+<img src="https://streak-stats.demolab.com?user=DarshanaChandel&hide_border=true&background=0D1117&ring=8BBAFF&fire=F0B86E&currStreakLabel=8BBAFF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="80%" />
 
-### 4. Golden Hour
 
-An emergency-response platform designed to connect ambulances, hospitals, and families through hospital matching and verified medical resource availability.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanaChandel&bg_color=0D1117&color=C9D1D9&line=6D9EEB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" /></div>07 / LET'S CONNECT
+<div align="center">I'm always glad to connect with developers, open-source contributors, builders, and people who enjoy exchanging ideas.
 
-**Focus:** Emergency coordination, healthcare accessibility and real-time information.
+<a href="https://github.com/DarshanaChandel"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-[Repository](https://github.com/DarshanaChandel/GOLDEN-HOUR)
 
-### 5. ScanBite
 
-A food product safety intelligence concept focused on helping consumers verify packaged food information and enabling better complaint and verification workflows.
-
-**Focus:** Food transparency, product verification and public safety.
-
-## Open Source
-
-### Oppia
-
-Currently exploring and contributing to [Oppia](https://github.com/oppia/oppia), an open-source educational platform.
-
-My contribution interests include:
-
-- Frontend development and Angular/TypeScript.
-- Lesson Player functionality and learner experience.
-- Understanding existing architecture and improving components.
-- Writing and validating tests.
-- Collaborative development, code reviews and issue investigation.
-
-I'm actively working towards becoming a stronger open-source contributor and preparing for GSoC 2027.
-
-## Achievements & Recognition
-
-- 🏆 IET India Scholarship 2026 – Ranked among the Top 3,000 applicants out of 48,761.
-- 🥉 Smart India Hackathon – Internal selection, Rank 3 out of 83 teams, Team VITALITY.
-- 🎤 Vande Mataram 150 Years Elocution Competition – Second Prize.
-- ✍️ Kartavya Path National Essay Writing Competition – Ranked 99th.
-- 🚀 AWS x GrowthX OffCampus Mumbai – Participated in an AWS-sponsored builders' meet.
-
-## GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DarshanaChandel&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DarshanaChandel\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanaChandel&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DarshanaChandel\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=DarshanaChandel&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DarshanaChandel\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-\<p align="center">
-&#x20; \<b>Build. Break. Understand. Improve. Repeat.\</b>
-&#x20; \<br/>
-&#x20; Always learning, always building.
-\</p>
+Curiosity starts the build. Consistency takes it further.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:312E81,55:172554,100:090E1A" width="100%" alt="" /></div>
